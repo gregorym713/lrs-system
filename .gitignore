@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+journal/trades.json
+journal/vault.csv
+brain.json
+PERSISTENT_MEMORY.md
+LRS_SYSTEM_CONSTRAINTS.md
+sync_errors.log
+.DS_Store

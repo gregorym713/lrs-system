@@ -1,0 +1,26 @@
+//@version=5
+indicator("LRS Webhook", overlay=true)
+
+// Fires on every confirmed candle close.
+// Set alert URL to: http://YOUR_SERVER_IP:8000/candle
+// Alert message: paste the string below as the webhook body (JSON)
+
+// ── Pine Script alert string ──────────────────────────────────────────
+// Use this as your alert message (TradingView → Create Alert → Message):
+//
+// {"symbol":"{{ticker}}","timeframe":"{{interval}}","open":{{open}},"high":{{high}},"low":{{low}},"close":{{close}},"volume":{{volume}},"timestamp":{{timenow}}}
+//
+// ─────────────────────────────────────────────────────────────────────
+
+if barstate.isconfirmed
+    alert(
+        '{"symbol":"' + syminfo.ticker + '",' +
+        '"timeframe":"' + str.tostring(timeframe.period) + '",' +
+        '"open":'   + str.tostring(open,   "#.##") + ',' +
+        '"high":'   + str.tostring(high,   "#.##") + ',' +
+        '"low":'    + str.tostring(low,    "#.##") + ',' +
+        '"close":'  + str.tostring(close,  "#.##") + ',' +
+        '"volume":' + str.tostring(volume, "#") + ',' +
+        '"timestamp":' + str.tostring(time) + '}',
+        alert.freq_once_per_bar_close
+    )

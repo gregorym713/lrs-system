@@ -1,0 +1,28 @@
+version: "3.9"
+
+services:
+  lrs:
+    build: .
+    restart: always
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Persistent data — survives container rebuilds
+      - lrs_journal:/app/journal
+      - lrs_brain:/app/brain.json
+      - lrs_memory:/app/PERSISTENT_MEMORY.md
+      - lrs_constraints:/app/LRS_SYSTEM_CONSTRAINTS.md
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  lrs_journal:
+  lrs_brain:
+  lrs_memory:
+  lrs_constraints:

@@ -1,0 +1,11 @@
+KILLZONE WINDOW: {window} is now active.
+
+8-candle logic: {8_candle}
+Current state: {payload_summary}
+
+Recent context:
+{history}
+
+New killzone window opened. What does the 8-candle sequence tell us?
+What needs to happen in this window for a setup to form?
+One or two sentences.

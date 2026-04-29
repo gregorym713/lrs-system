@@ -1,0 +1,11 @@
+DISTRIBUTION WINDOW — No active setup.
+
+Current state:
+{payload_summary}
+
+Recent context:
+{history}
+
+Distribution is active but no setup has formed.
+What is price doing? What would need to happen for a setup to trigger?
+Keep it brief — one or two sentences.

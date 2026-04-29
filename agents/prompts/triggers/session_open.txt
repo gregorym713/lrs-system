@@ -1,0 +1,9 @@
+SESSION OPEN
+
+New session is live. Brain memory has been loaded.
+
+{payload}
+
+Orient the trader. What phase are we in, what are we watching for tonight,
+and what does memory tell us about this market's recent behavior?
+Keep it brief — one paragraph, set the tone for the session.

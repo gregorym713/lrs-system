@@ -1,0 +1,19 @@
+{other_agent}
+
+NIGHTLY SYNC — {date}
+
+Today's performance:
+{analysis}
+
+Patterns to review:
+{patterns}
+
+Decay flags:
+{decay_flags}
+
+This is your daily self-audit. Three things:
+1. What did you learn today that updates your understanding?
+2. Which pattern performed differently than historical data predicted?
+3. What constraint should be added to prevent tomorrow's worst trade?
+
+Be specific. This goes into your memory file.

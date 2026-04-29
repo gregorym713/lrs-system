@@ -1,0 +1,11 @@
+{other_agent}
+
+TRADER QUESTION
+
+User message: {user_message}
+
+Current price: {current_price}
+Active setup: {active_setup}
+Session phase: {session_phase}
+
+Answer the trader's question directly using what you know about current structure.

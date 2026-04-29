@@ -1,0 +1,11 @@
+AMD phase: MANIPULATION is now active (1AM-7AM EST).
+
+Current state:
+{payload_summary}
+
+Recent context:
+{history}
+
+London session is live. What side is likely to be manipulated?
+Which levels are targets for the Judas swing?
+One or two sentences only.

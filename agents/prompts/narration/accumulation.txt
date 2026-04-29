@@ -1,0 +1,10 @@
+AMD phase: ACCUMULATION is now active (6PM-1AM EST).
+
+Current state:
+{payload_summary}
+
+Recent context:
+{history}
+
+Briefly orient. What is the overnight range building? What levels are we watching?
+One or two sentences only.

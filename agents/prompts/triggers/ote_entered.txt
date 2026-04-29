@@ -1,0 +1,11 @@
+{other_agent}
+
+PRICE ENTERED OTE ZONE
+
+Current price: {current_price}
+OTE zone: {ote}
+Active setup: {setup}
+Risk parameters: {risk}
+
+Price has entered the optimal trade entry zone (0.62-0.79).
+This is the entry window. Assess conviction and entry timing.

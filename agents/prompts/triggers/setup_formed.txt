@@ -1,0 +1,27 @@
+{other_agent}
+
+SETUP FORMED — {grade} GRADE
+
+Current price: {current_price}
+Direction: {direction}
+Session phase: {session_phase}
+
+Confluence confirmed:
+{confluence}
+
+OTE levels:
+{ote}
+
+STDEV targets:
+{stdev}
+
+Risk calculation:
+{risk}
+
+Brain context:
+{brain_context}
+
+Liquidity picture:
+{liquidity}
+
+Analyze this setup. What is the structure telling us?

@@ -1,0 +1,11 @@
+{other_agent}
+
+SETUP INVALIDATED
+
+Setup: {setup}
+Invalidation reason: {reason}
+Current price: {current_price}
+
+The setup has been invalidated. Price closed beyond the stop level.
+What happened? What does the structure look like now?
+Is there a new narrative forming or is this a choppy session?

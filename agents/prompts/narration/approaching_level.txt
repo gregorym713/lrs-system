@@ -1,0 +1,12 @@
+APPROACHING LEVEL: {level_name} at {level_price}
+
+Current price: {current_price} ({distance_ticks} ticks away)
+Session phase: {session_phase}
+Current state: {payload_summary}
+
+Recent context:
+{history}
+
+Price is approaching a key level. What happens if it sweeps?
+What is the FVG structure around this level?
+One sentence only.

@@ -1,0 +1,12 @@
+LEVEL SWEPT: {swept_level} at {swept_price}
+
+Current price: {current_price}
+Session phase: {session_phase}
+Current state: {payload_summary}
+
+Recent context:
+{history}
+
+A key liquidity level was just swept. What does this mean for direction?
+Is there FVG alignment that could produce a setup?
+One or two sentences.

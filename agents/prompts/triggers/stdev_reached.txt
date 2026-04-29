@@ -1,0 +1,12 @@
+{other_agent}
+
+STDEV -2.0 TARGET REACHED
+
+Current price: {current_price}
+Primary target hit: {stdev}
+Extended target (-2.5): {minus_2_5}
+Max expansion (-4.0): {minus_4}
+Active setup: {setup}
+
+Primary target has been reached.
+Assess: take profit, partial, or hold for -2.5/-4.0?

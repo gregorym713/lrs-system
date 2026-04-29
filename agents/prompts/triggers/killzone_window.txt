@@ -1,0 +1,8 @@
+KILLZONE WINDOW OPEN: {window}
+
+8-candle logic: {8_candle}
+Session phase: {session_phase}
+
+New killzone window is active.
+What are we watching? What needs to happen for a setup to form?
+Keep it brief — this is orientation, not analysis.
